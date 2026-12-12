@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DentaHub | نظام إدارة عيادات الأسنان</title>
+<meta name="description" content="DentaHub: نظام إدارة عيادات الأسنان.">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="stylesheet" href="./main.css">
+</head>
+<body>
+<div id="root"></div>
+<script>
+(function () {
+  var kitState = { initialRoute: window.location.pathname + window.location.search + window.location.hash };
+  window.instinctFile = window.instinctFile || {
+    initialRoute: kitState.initialRoute,
+    route: function () {},
+    asset: function (value) { return value; }
+  };
+  window.addEventListener('popstate', function () {
+    window.dispatchEvent(new CustomEvent('instinct-route', { detail: window.location.pathname + window.location.search }));
+  });
+})();
+</script>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
