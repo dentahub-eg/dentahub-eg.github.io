@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">DentaHub logo</title>
+<desc id="desc">DentaHub dental technology logo with a navy and teal tooth symbol and wordmark.</desc>
+<defs>
+  <linearGradient id="dhGradient" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0878F9"/>
+    <stop offset="100%" stop-color="#08C5C7"/>
+  </linearGradient>
+  <linearGradient id="dhSweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0878F9"/>
+    <stop offset="100%" stop-color="#08C5C7"/>
+  </linearGradient>
+</defs>
+<g transform="translate(35 24)">
+  <path d="M170 35 C126 5 65 19 42 69 C18 121 43 190 73 239 C88 263 103 280 119 279 C139 278 143 235 159 216 C174 198 193 199 207 219 C222 241 224 278 246 279 C270 280 288 247 303 218 C331 165 345 108 322 65 C295 15 233 7 190 35 C183 40 177 40 170 35Z" fill="none" stroke="url(#dhGradient)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 171 C104 195 215 134 335 103" fill="none" stroke="url(#dhSweep)" stroke-width="19" stroke-linecap="round"/>
+  <path d="M284 70 C307 79 322 97 328 119" fill="none" stroke="#08C5C7" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#08C5C7">
+    <rect x="252" y="218" width="14" height="14" rx="3"/><rect x="274" y="218" width="14" height="14" rx="3"/>
+    <rect x="252" y="240" width="14" height="14" rx="3"/><rect x="274" y="240" width="14" height="14" rx="3"/>
+  </g>
+</g>
+<g font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-weight="750">
+  <text x="420" y="190" font-size="126" fill="#102B66" letter-spacing="-5">Denta</text>
+  <text x="755" y="190" font-size="126" fill="#08C5C7" letter-spacing="-5">Hub</text>
+</g>
+<text x="425" y="255" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="30" font-weight="500" fill="#718096" letter-spacing="8">MANAGE  •  CARE  •  GROW</text>
+</svg>
